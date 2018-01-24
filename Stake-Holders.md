@@ -1,3 +1,3 @@
-+2 students
-undergraduate students
-graduate students
++2 Students
+Undergraduate Students
+Graduate Students
