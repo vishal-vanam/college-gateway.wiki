@@ -7,7 +7,7 @@ With the literature survey, stating that not many of the below objectives being 
  o Not limited to specific region Unlike few web application which are centric to certain boundary or country, the project primarily focuses on study-abroad programs. 
 o Featured Colleges As to focus on quicker response time, the application initially focuses on a few featured colleges, where at later stage deals with a huge data with a few optimizations featuring it.  
 
-Hopefully, CAREER GUIDE would definitely reach out to those problems and many other. The novel of the project is Newsfeeds relevant to the user search with a less complex point to point view.  
+Hopefully, College-Gateway would definitely reach out to those problems and many other. The novel of the project is Newsfeeds relevant to the user search with a less complex point to point view.  
 
 Software Architecture: The project is dealt with python using Django framework in Ubuntu OS besides using HTML, CSS, JS for front-end and MySQL/POSTgre SQL for back-end. There are more or less a few python modules in Django framework but here are a few frequently used modules: admin for admin, auth for authentication module, redirects used as an anchor module, sessions for storing anonymous data, sites for multiple websites operation for same shared database and some other like settings etc …. As it is a engineering project (never ending for idealization and development), and even better to get more efficient database management and fine user interface, giving us more scope of technical advancement and more over it is our first real world product, so always be focused and interested.   
 
